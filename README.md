@@ -14,28 +14,6 @@ PCA creates uncorrelated (orthogonal) components
 Low-variance components often represent noise
 PCA discards them
 
-How PCA Works (Conceptual Flow)
-Original Data (13 features)
-        │
-        ├── Standardization
-        │
-        ├── Covariance Matrix
-        │
-        ├── Eigenvectors (directions)
-        │
-        ├── Eigenvalues (importance)
-        │
-        └── Top 2 Principal Components
-
-PCA uses eigenvectors to find the best directions to project data
- and eigenvalues to decide which directions matter most.
-
- PCA vs Feature Selection
-        PCA	                            Feature Selection
- Creates new features	                 Selects existing
-Loses interpretability	                  Retains meaning
-Removes correlation	                    May keep correlation
-
 
 We’ll use load_wine, which is perfect for PCA because it has many correlated features.
 What you’ll see as a result:
@@ -74,4 +52,5 @@ Gradient descent	Optimization
 Analogy:
 
 PCA = a straight ruler that measures overall spread of data.
+
 t-SNE = a rubber band that stretches and bends to keep neighbors together.
