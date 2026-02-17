@@ -39,9 +39,10 @@ Removes correlation	                    May keep correlation
 
 We’ll use load_wine, which is perfect for PCA because it has many correlated features.
 What you’ll see as a result:
-✔ 3 wine classes separated
-✔ Data compressed from 13D → 2D
-✔ Minimal information loss
+1. 3 wine classes separated
+2.Data compressed from 13D → 2D
+3. Minimal information loss
+
 Because:
 PCA creates new meaningful features
 Each component is a combination of original features
